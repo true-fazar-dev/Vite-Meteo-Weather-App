@@ -18,5 +18,8 @@ export default defineConfig({
       usePolling: true,  
       ignored: ['**/vite.config.ts', '**/vite.config.js'] 
     },
+  },
+  preview:{
+    port: 5173
   }
 })

@@ -5,6 +5,7 @@ import WeatherLoading from "./components/WeatherLoading"
 import WeatherHeader from "./components/WeatherHeader"
 import WeatherForecast from "./components/WeatherForecast" 
 import { WEATHER_SCHEMA } from "./schema/weatherSchema"
+import { Helmet } from "react-helmet-async"
 
 export default function App() {
   const [weather,setWeather] = useState<Weather | null>(null)
@@ -67,6 +68,14 @@ export default function App() {
   }
   
   return (
+  <> 
+  <Helmet>
+    <title>Vite Meteo | {location}</title>
+    <meta name='description' content={weather.data.list[0].weather[0].description}/>
+    <meta property='og:title' content={'weather in '+ location}/>
+    <meta property="og:type" content="weather app" />
+ 
+  </Helmet>
   <div className="flex flex-col items-center min-h-screen bg-gray-200 justify-center py-10 font-sans">
       <div className="bg-gradient-to-br from-indigo-600 to-purple-300 rounded-xl p-4 w-80 shadow">
         <div className="p-2 mb-2">
@@ -91,6 +100,7 @@ export default function App() {
       </div>
        
     </div>
+    </>
   )
 }
 
