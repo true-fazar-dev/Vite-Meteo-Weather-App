@@ -14,6 +14,9 @@ export default function renderIcon(weatherCondition:string){
         case "Thunderstorm":
             iconClass = 'fa fa-bolt'
             break
+        case "Snow":
+            iconClass = 'fa fa-snowflake-o'
+            break
         default :
             iconClass = 'fa fa-question'
             break
