@@ -15,7 +15,7 @@ export default function App() {
 
   //fetch default weather from backend
   useEffect(()=>{
-    fetch(`http://localhost:3000/api/weather?location=${location}`)
+    fetch(`${import.meta.env.VITE_WEATHER_FETCH}${location}`)
       .then((res)=>res.json())
       .then((json)=>{
         setWeather(json)
@@ -39,8 +39,8 @@ export default function App() {
     const weatherQuery = WEATHER_SCHEMA.parse(weatherQueryResult)
     
     try{
-      const weatherData = await fetch(`http://localhost:3000/api/weather?location=${weatherQuery}`)
-      
+      const weatherData = await fetch(import.meta.env.VITE_WEATHER_FETCH + weatherQuery)
+      console.log(import.meta.env.VITE_WEATHER_FETCH)
       if(!weatherData.ok){
         setErrorMessage('city is not found!')
          
