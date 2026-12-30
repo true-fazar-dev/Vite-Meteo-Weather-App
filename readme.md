@@ -92,6 +92,7 @@ PORT=3000
 NODE_ENV=development
 WEATHER_API_KEY=your_openweather_api_key_here
 REDIS_URL=redis://redis:6379
+VITE_WEATHER_FETCH=YOUR_BACKEND_API_ENDPOINT
 ```
 
 > [!NOTE]
@@ -108,4 +109,7 @@ After setting up .ENV, run docker into command:
 - **redis rate limit:** https://redis.io/docs/latest/develop/use-cases/rate-limiter/
 - **redis caching:** https://blog.stackademic.com/building-a-weather-app-with-redis-caching-using-node-js-and-express-51088d1146b8
 - **backend express:** https://blog.logrocket.com/express-typescript-node/
-
+- **Express error handling:** https://medium.com/@xiaominghu19922/proper-error-handling-in-express-server-with-typescript-8cd4ffb67188 
+- **zod and regex:** https://zod.dev/
+- **jest & supertest:** https://towardsdev.com/api-testing-with-jest-and-supertest-a-step-by-step-guide-53de44490036
+- **vitest and testing-library:** https://www.freecodecamp.org/news/how-to-test-react-applications-with-vitest/

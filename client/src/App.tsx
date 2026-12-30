@@ -39,8 +39,8 @@ export default function App() {
     const weatherQuery = WEATHER_SCHEMA.parse(weatherQueryResult)
     
     try{
-      const weatherData = await fetch(import.meta.env.VITE_WEATHER_FETCH + weatherQuery)
-      console.log(import.meta.env.VITE_WEATHER_FETCH)
+      const weatherData = await fetch(`${import.meta.env.VITE_WEATHER_FETCH}${weatherQuery}`)
+       
       if(!weatherData.ok){
         setErrorMessage('city is not found!')
          
